@@ -4,23 +4,21 @@ import lexer
 import Parse
 import evaluator
 import printTree
-
+import Decipher
 def main():
-    srcCode = "poopoo"
-    if (srcCode == "poopoo"):
-        print("poopoo")
-        print("Now it is time to go poo poo")
-    else:
-        tokSeq = lexer.tokenize(srcCode)
-        result = Parse.parserEX(0, tokSeq)
-        printTree.printTree(result)
-        print()
+    print("\n Hello baby language.\n Enter baby exp and see what you get.")
+    while True:
+     babyExp = input(">>>")
+     if babyExp == "poopoo":
+            break     
+     srcCode = Decipher.decipher(babyExp)
+     print("The deciphered code is: ", srcCode)
+     srcList = lexer.tokenize(srcCode)
+     rootNode = Parse.parserEX(0, srcList)
+     result = evaluator.evaluate(rootNode)
+     print("The result is: ", result)
     
-    
-        evalResult = evaluator.evaluate(result)
-        print("The result is: ", evalResult)
-    
-   
+print("Now it is time to go poo poo.")
 
    
 
