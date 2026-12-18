@@ -1,4 +1,4 @@
-#COMP 340 HW5
+#COMP 340 Final
 #Omar Mahmoud
 import lexer
 import Parse
